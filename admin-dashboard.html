@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Admin Dashboard | Career Guidance</title>
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Navbar -->
+  <header class="navbar">
+    <h2>Career Guidance - Admin</h2>
+    <div>
+      <a href="#" id="logoutBtn">Logout</a>
+    </div>
+  </header>
+
+  <!-- Dashboard Section -->
+  <section class="dashboard-section">
+
+    <h1 class="dashboard-title">Admin Dashboard</h1>
+    <p class="dashboard-subtitle">
+      Manage colleges, students and aptitude tests
+    </p>
+
+    <div class="card-container">
+
+      <div class="card" onclick="location.href='add-college.html'">
+        <h3>Add College</h3>
+        <p>Add new colleges and courses</p>
+      </div>
+
+      <div class="card" onclick="location.href='manage-colleges.html'">
+        <h3>Manage Colleges</h3>
+        <p>Edit or delete college details</p>
+      </div>
+
+      <div class="card" onclick="location.href='view-students.html'">
+        <h3>View Students</h3>
+        <p>Check registered students & scores</p>
+      </div>
+
+      <div class="card" onclick="location.href='test-management.html'">
+        <h3>Test Management</h3>
+        <p>Add aptitude test questions</p>
+      </div>
+
+
+    </div>
+
+  </section>
+
+  <script type="module" src="admin.js"></script>
+</body>
+</html>

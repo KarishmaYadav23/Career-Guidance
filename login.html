@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login | Career Guidance</title>
+
+  <!-- Main CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Navbar -->
+  <header class="navbar">
+    <h2>Career Guidance</h2>
+    <div>
+      <a href="index.html">Home</a>
+      <a href="signup.html">Sign Up</a>
+    </div>
+  </header>
+
+  <!-- Login Section -->
+  <section class="login-section">
+
+    <div class="login-card">
+      <h2>Student Login</h2>
+      <p>Access your career dashboard</p>
+
+     <form id="loginForm">
+        <input name="email" type="email" placeholder="Email" required>
+        <input name="password" type="password" placeholder="Password" required>
+        <button type="submit">Login</button>
+     </form>
+
+      <span class="divider">or</span>
+
+      <a href="signup.html" class="link-text">
+        New user? Create account
+      </a>
+    </div>
+
+  </section>
+<script type="module" src="auth.js"></script>
+</body>
+</html>

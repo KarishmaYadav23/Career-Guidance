@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Add College | Admin</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="navbar">
+  <h2>Career Guidance - Admin</h2>
+  <div>
+    <a href="admin-dashboard.html">Dashboard</a>
+  </div>
+</header>
+
+<section class="login-section">
+
+  <div class="login-card">
+    <h2>Add College</h2>
+    <p>Enter college details</p>
+
+    <form id="collegeForm">
+      <input type="text" name="name" placeholder="College Name" required>
+      <input type="text" name="course" placeholder="Course (Engineering / Management)" required>
+      <input type="text" name="location" placeholder="Location (India / Abroad)" required>
+      <input type="number" name="fees" placeholder="Fees" required>
+      <input type="text" name="eligibility" placeholder="Eligibility (CGPA / Exam)" required>
+
+      <button type="submit">Add College</button>
+    </form>
+
+  </div>
+
+</section>
+
+<script type="module" src="add-college.js"></script>
+</body>
+</html>

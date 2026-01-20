@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Student Dashboard | Career Guidance</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<header class="navbar">
+  <h2>Career Guidance</h2>
+  <div>
+    <a href="#" id="logoutBtn">Logout</a>
+  </div>
+</header>
+
+<section class="dashboard-section">
+  <h1 class="dashboard-title">Student Dashboard</h1>
+  <p class="dashboard-subtitle">
+    Explore colleges, take aptitude test and plan your career
+  </p>
+
+  <div class="card-container">
+
+    <div class="card" onclick="location.href='career-selection.html'">
+      <h3>Career Selection</h3>
+      <p>Select Engineering or Management</p>
+    </div>
+
+    <div class="card" onclick="location.href='location-selection.html'">
+      <h3>Location Preference</h3>
+      <p>Choose India or Abroad</p>
+    </div>
+
+    <div class="card" onclick="location.href='college-list.html'">
+      <h3>Explore Colleges</h3>
+      <p>View colleges based on eligibility</p>
+    </div>
+
+    <div class="card" onclick="location.href='aptitude-test.html'">
+      <h3>Aptitude Test</h3>
+      <p>Check your skills with MCQs</p>
+    </div>
+
+  </div>
+</section>
+
+<script type="module" src="student.js"></script>
+</body>
+</html>

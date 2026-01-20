@@ -1,0 +1,428 @@
+/*  GLOBAL VARIABLES & RESET */
+
+:root {
+  --green-1: #4CBB17;
+  --green-2: #48872B;
+  --green-3: #39542C;
+  --green-4: #293325;
+  --white: #ffffff;
+  --black: #000000;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Tahoma, sans-serif;
+}
+
+body {
+  background-color: #f9f9f9;
+  color: var(--green-4);
+  line-height: 1.6;
+}
+
+/* NAVBAR */
+
+.navbar {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background: linear-gradient(90deg, var(--green-4), var(--green-3));
+  color: var(--white);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 30px;
+}
+
+.navbar h2 {
+  font-weight: 600;
+}
+
+.navbar a {
+  color: var(--white);
+  text-decoration: none;
+  margin-left: 20px;
+  font-weight: 500;
+  position: relative;
+}
+
+/* Underline hover animation */
+.navbar a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -5px;
+  width: 0%;
+  height: 2px;
+  background: var(--green-1);
+  transition: width 0.3s ease;
+}
+
+.navbar a:hover::after {
+  width: 100%;
+}
+
+   /* HERO SECTION */
+
+.hero {
+  background: linear-gradient(
+      rgba(41, 51, 37, 0.7),
+      rgba(41, 51, 37, 0.7)
+    ),
+    url("bg-pattern.png");
+  background-size: cover;
+  background-position: center;
+  text-align: center;
+  color: var(--white);
+  padding: 80px 20px;
+}
+
+.hero h1 {
+  font-size: 2.6rem;
+  margin-bottom: 15px;
+}
+
+.hero p {
+  font-size: 1.1rem;
+  opacity: 0.9;
+}
+   /* CARD SECTION WITH IMAGE LOGIC */
+
+
+.card-container {
+  position: relative;
+  padding: 70px 40px;
+
+  background-image: url("bg-pattern.png");
+  background-size: cover;
+  background-position: center;
+}
+
+/* Light overlay for readability */
+.card-container::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(255, 255, 255, 0.88);
+  z-index: 0;
+}
+
+/* Grid */
+.card-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 30px;
+}
+
+/* CARD DESIGN */
+
+.card {
+  position: relative;
+  z-index: 1;
+
+  background: var(--white);
+  border-radius: 18px;
+  padding: 30px 25px;
+  text-align: center;
+
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.15);
+  transition: all 0.45s ease;
+  cursor: pointer;
+}
+
+/* Glow border using pseudo-element */
+.card::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: 18px;
+  background: linear-gradient(
+    135deg,
+    transparent,
+    rgba(76, 187, 23, 0.4),
+    transparent
+  );
+  opacity: 0;
+  transition: opacity 0.4s ease;
+}
+
+/* Hover Effect */
+.card:hover {
+  transform: translateY(-14px) scale(1.04);
+  box-shadow: 0 25px 50px rgba(76, 187, 23, 0.35);
+}
+
+.card:hover::before {
+  opacity: 1;
+}
+
+/* Card Content */
+.card h3 {
+  color: var(--green-2);
+  margin-bottom: 12px;
+  font-size: 1.3rem;
+}
+
+.card p {
+  color: var(--green-4);
+  font-size: 0.95rem;
+}
+
+
+/* RESPONSIVE DESIGN */
+
+
+@media (max-width: 992px) {
+  .hero h1 {
+    font-size: 2.2rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .navbar {
+    flex-direction: column;
+    gap: 10px;
+    text-align: center;
+  }
+
+  .hero {
+    padding: 60px 15px;
+  }
+
+  .card-container {
+    padding: 50px 20px;
+  }
+}
+
+@media (max-width: 480px) {
+  .hero h1 {
+    font-size: 1.8rem;
+  }
+
+  .card {
+    padding: 25px 20px;
+  }
+}
+
+
+   /* LOGIN PAGE STYLES */
+.login-section {
+  min-height: calc(100vh - 70px);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  background: linear-gradient(
+      rgba(255, 255, 255, 0.85),
+      rgba(255, 255, 255, 0.85)
+    ),
+    url("bg-pattern.png");
+
+  background-size: cover;
+  background-position: center;
+  padding: 30px;
+}
+
+/* Login Card */
+.login-card {
+  background: var(--white);
+  width: 100%;
+  max-width: 380px;
+  padding: 35px 30px;
+  border-radius: 20px;
+  text-align: center;
+
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.2);
+  animation: slideUp 0.6s ease;
+}
+
+.login-card h2 {
+  color: var(--green-2);
+  margin-bottom: 5px;
+}
+
+.login-card p {
+  font-size: 0.9rem;
+  color: var(--green-4);
+  margin-bottom: 25px;
+}
+
+/* Inputs */
+.login-card input {
+  width: 100%;
+  padding: 12px 14px;
+  margin-bottom: 15px;
+  border-radius: 10px;
+  border: 1.5px solid #ccc;
+  font-size: 0.95rem;
+  outline: none;
+  transition: all 0.3s ease;
+}
+
+.login-card input:focus {
+  border-color: var(--green-1);
+  box-shadow: 0 0 0 3px rgba(76, 187, 23, 0.2);
+}
+
+/* Button */
+.login-card button {
+  width: 100%;
+  padding: 12px;
+  background: linear-gradient(135deg, var(--green-1), var(--green-2));
+  color: white;
+  font-size: 1rem;
+  font-weight: 600;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.login-card button:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 25px rgba(76, 187, 23, 0.45);
+}
+
+/* Divider */
+.divider {
+  display: block;
+  margin: 20px 0;
+  font-size: 0.85rem;
+  color: #777;
+}
+
+/* Links */
+.link-text {
+  color: var(--green-2);
+  text-decoration: none;
+  font-size: 0.9rem;
+}
+
+.link-text:hover {
+  text-decoration: underline;
+}
+
+/* Animation */
+@keyframes slideUp {
+  from {
+    opacity: 0;
+    transform: translateY(25px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+
+/* 
+   ADMIN DASHBOARD*/
+
+.dashboard-section {
+  padding: 60px 40px;
+  min-height: calc(100vh - 70px);
+
+  background: linear-gradient(
+      rgba(255, 255, 255, 0.9),
+      rgba(255, 255, 255, 0.9)
+    ),
+    url("bg-pattern.png");
+
+  background-size: cover;
+  background-position: center;
+}
+
+.dashboard-title {
+  text-align: center;
+  color: var(--green-3);
+  font-size: 2.4rem;
+}
+
+.dashboard-subtitle {
+  text-align: center;
+  margin-bottom: 40px;
+  color: var(--green-4);
+  font-size: 1rem;
+}
+
+/* Reuse card-container & card styles */
+
+/* Delete Button */
+.delete-btn {
+  margin-top: 15px;
+  padding: 8px 14px;
+  background: crimson;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.delete-btn:hover {
+  opacity: 0.85;
+}
+
+.card {
+  position: relative;
+  z-index: 1;
+}
+
+.card::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: 18px;
+  background: linear-gradient(
+    135deg,
+    transparent,
+    rgba(76, 187, 23, 0.4),
+    transparent
+  );
+  opacity: 0;
+  transition: opacity 0.4s ease;
+  pointer-events: none;   
+}
+
+.career-card {
+  cursor: pointer;
+}
+
+.career-card:hover {
+  border: 2px solid var(--green-1);
+}
+
+
+.apply-btn {
+  margin-top: 15px;
+  padding: 10px;
+  width: 100%;
+  background: linear-gradient(135deg, var(--green-1), var(--green-2));
+  color: white;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.apply-btn:hover {
+  opacity: 0.9;
+}
+
+/* admin hidden button */
+.admin-link {
+  position: fixed;
+  bottom: 8px;
+  right: 10px;
+  font-size: 11px;
+  color: #999;
+  text-decoration: none;
+  opacity: 0.3;
+  transition: opacity 0.3s ease;
+}
+
+.admin-link:hover {
+  opacity: 0.8;
+  color: #4CBB17;
+}
