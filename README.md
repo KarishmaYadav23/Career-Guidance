@@ -1,6 +1,16 @@
 # Career Guidance Web Application
 
-A web-based Career Guidance System designed to help students choose suitable career paths and colleges based on their interests, location preferences, eligibility, and aptitude test results.
+A web-based Career Guidance System designed to help students choose the most suitable colleges and courses based on eligibility criteria, entrance exam results, location preference, and aptitude test performance.
+The system provides structured information for institutions in India and Abroad and assists students in making informed career decisions.
+
+---
+Live Demo & Repository
+
+## Live Project (Firebase Hosting):
+https://career-guidance-4f13f.web.app
+
+## GitHub Repository:
+https://github.com/KarishmaYadav23/Career-Guidance
 
 ---
 
@@ -10,13 +20,17 @@ The Career Guidance Web Application provides a centralized platform where studen
 
 ---
 
-## Objectives
+## Problem Statement
 
-- Help students choose the right career path
-- Provide filtered college recommendations
-- Conduct aptitude tests for students
-- Enable admin to manage colleges and students
-- Maintain secure role-based access
+Students often face difficulty in selecting the right college and course due to lack of centralized and reliable information.
+This system provides complete details such as:
+- College fees
+- Eligibility criteria
+- Placement opportunities
+- Location-based filtering
+- Aptitude test evaluation
+
+The application simplifies the decision-making process for students and parents.
 
 ---
 
@@ -106,12 +120,17 @@ All test cases executed successfully.
 
 ## How to Run the Project
 
+### Run the Project Locally
+
 1. Clone the repository
 2. Open project folder in VS Code
 3. Configure Firebase project
 4. Update `firebase-config.js` with your credentials
 5. Run using **Live Server**
 6. Open browser and test the application
+### Run the Project using the live link
+
+https://career-guidance-4f13f.web.app
 
 ---
 
